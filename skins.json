@@ -1,0 +1,43 @@
+{
+	"geometry": "skinpacks/skins.json",
+	"skins": [
+		{
+			"localization_name": "alien:TheAlienDoctor",
+			"geometry": "geometry.humanoid.custom",
+			"texture": "Alien.png",
+			"type": "free"
+		},
+		{
+			"localization_name": "alien:Sleeves",
+			"geometry": "geometry.humanoid.custom",
+			"texture": "AlienSleeves.png",
+			"type": "free"
+		},
+		{
+			"localization_name": "alien:Basic",
+			"geometry": "geometry.humanoid.custom",
+			"texture": "Basic.png",
+			"type": "free"
+		},
+		{
+			"localization_name": "alien:Detailed",
+			"geometry": "geometry.humanoid.custom",
+			"texture": "Detailed.png",
+			"type": "free"
+		},
+		{
+			"localization_name": "alien:Pog",
+			"geometry": "geometry.humanoid.custom",
+			"texture": "AlienPog.png",
+			"type": "free"
+		},
+		{
+			"localization_name": "alien:Derp",
+			"geometry": "geometry.humanoid.custom",
+			"texture": "AlienDerp.png",
+			"type": "free"
+		}
+	],
+	"serialize_name": "§1§lAlien's§r §eSkin Pack §4(SP-V2.0.0)§r",
+	"localization_name": "alien:SkinPack2"
+}
